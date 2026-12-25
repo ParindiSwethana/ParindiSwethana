@@ -1,6 +1,6 @@
 # Hi there, I'm Parindi Swethana! 👋
 
-### Computer Science Undergraduate | Full-Stack Developer | Open-Source Contributor
+### Computer Science Undergraduate | Open-Source Contributor
 
 I'm a Computer Science undergraduate passionate about building practical software solutions and creating user-friendly web experiences. I enjoy exploring new technologies, solving problems, and contributing to open-source projects.
 
