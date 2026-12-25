@@ -52,8 +52,6 @@ A disaster management platform that allows citizens to report disasters and admi
 ### Event Ticket Booking System
 A distributed event booking system exploring time synchronization, ordering, and fault tolerance using Python, FastAPI, SQLite, and Docker Compose.
 
-### LoungeMesh
-Contributing to an open-source project focused on improving the user experience and functionality of the platform.
 
 ---
 
